@@ -111,10 +111,10 @@ export function DesktopRail({ collapsed }: { collapsed: boolean }) {
           <Button aria-label={tr("账号与个人中心")} className="win-account" onClick={() => { setTab("profile"); if (!user) setLoginOpen(true); }}>
             <Avatar size={34} hue={220} name={user?.nickname} icon={user ? undefined : <IUser size={17} />} />
             <span className="win-account-copy">
-              <strong>{user?.nickname || tr("登录 HGhubX")}</strong>
+              <strong>{user?.nickname || tr("登录 DramaShell")}</strong>
             </span>
           </Button>
-          <span className="win-sidebar-version">HGhubX for {platform === "macos" ? "macOS" : platform === "linux" ? "Linux" : "Windows"} {APP_VERSION}</span>
+          <span className="win-sidebar-version">DramaShell for {platform === "macos" ? "macOS" : platform === "linux" ? "Linux" : "Windows"} {APP_VERSION}</span>
         </div>
       </div>
     </nav>

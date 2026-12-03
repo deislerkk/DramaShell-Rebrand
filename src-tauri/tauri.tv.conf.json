@@ -1,15 +1,15 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "HGhubX TV",
-  "version": "2.2.5",
-  "identifier": "com.hghubx.tv",
+  "productName": "DramaShell TV",
+  "version": "3.0.0-rs.1",
+  "identifier": "com.dramashell.tv",
   "build": {
     "beforeDevCommand": "node scripts/build-android-tv.mjs --dev",
     "beforeBuildCommand": "node scripts/build-android-tv.mjs"
   },
   "bundle": {
     "android": {
-      "versionCode": 2002005
+      "versionCode": 3000000
     }
   }
 }

@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "HGhubX",
-  "version": "2.2.10",
-  "identifier": "com.hghubx.app",
+  "productName": "DramaShell",
+  "version": "3.0.0-rs.1",
+  "identifier": "com.dramashell.app",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:1420",
@@ -13,13 +13,13 @@
     "windows": [
       {
         "label": "main",
-        "title": "HGhubX",
+        "title": "DramaShell",
         "width": 1200,
         "height": 780,
         "minWidth": 900,
         "minHeight": 620,
         "decorations": false,
-        "backgroundColor": "#071218",
+        "backgroundColor": "#101012",
         "transparent": false,
         "resizable": true,
         "center": true
@@ -44,7 +44,7 @@
     ],
     "android": {
       "minSdkVersion": 24,
-      "versionCode": 2002010
+      "versionCode": 3000000
     }
   }
 }

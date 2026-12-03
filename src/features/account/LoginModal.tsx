@@ -40,7 +40,7 @@ export default function LoginModal() {
     if (!loginOpen) { setPassword(""); setShowPassword(false); setErr(""); }
     else if (user?.username) { setMode("login"); setUsername(prev => prev || user.username); }
   }, [loginOpen, user?.username]);
-  const title = mode === "login" ? tr("登录 HGhubX") : tr("注册 HGhubX");
+  const title = mode === "login" ? tr("登录 DramaShell") : tr("注册 DramaShell");
   const close = () => {
     if (pending.current) return;
     setLoginOpen(false);

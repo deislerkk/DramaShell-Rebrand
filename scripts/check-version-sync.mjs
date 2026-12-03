@@ -44,7 +44,7 @@ if (target === "all" || target === "standard") {
   const cargo = read("src-tauri/Cargo.toml");
   const cargoVersion = /^version\s*=\s*"([^"]+)"/m.exec(cargo)?.[1] ?? "";
   const lock = read("src-tauri/Cargo.lock");
-  const hghubxBlock = lock.split("[[package]]").find((block) => /^\s*name\s*=\s*"hghubx"\s*$/m.test(block));
+  const hghubxBlock = lock.split("[[package]]").find((block) => /^\s*name\s*=\s*"dramashell"\s*$/m.test(block));
   const lockVersion = /^\s*version\s*=\s*"([^"]+)"/m.exec(hghubxBlock ?? "")?.[1] ?? "";
 
   const versions = {

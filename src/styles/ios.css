@@ -4,10 +4,10 @@
   color-scheme: dark;
   --p-canvas:#101012; --p-bg:#151517; --p-s1:#232325; --p-s2:#2b2b2e;
   --p-s3:#343437; --p-s4:#48484d; --p-on:#f5f5f7; --p-mut:#b6b6bd; --p-dim:#a0a0a9;
-  --p-primary:#74b7ff; --p-on-primary:#082749; --p-pc:#193c60; --p-on-pc:#d4e8ff;
+  --p-primary:#a78bfa; --p-on-primary:#241a4d; --p-pc:#312e61; --p-on-pc:#d4e8ff;
   --p-sec:#343b45; --p-on-sec:#dcecff; --p-like:#ff819a; --p-star:#f5cc66;
   --p-success:#69d98b; --p-danger:#ff8e95; --p-on-danger:#47090f;
-  --p-glow:rgb(10 132 255 / .16); --p-hover:rgb(255 255 255 / .07); --p-tint:rgb(10 132 255 / .13);
+  --p-glow:rgb(139 92 246 / .16); --p-hover:rgb(255 255 255 / .07); --p-tint:rgb(139 92 246 / .13);
   --p-shadow:0 16px 48px rgb(0 0 0 / .22);
   --ios-edge:rgb(255 255 255 / .14); --ios-highlight:rgb(255 255 255 / .22);
   --ios-glass:rgb(40 40 44 / .78); --ios-glass-solid:#29292d;
@@ -25,10 +25,10 @@ html.theme-light {
   color-scheme:light;
   --p-canvas:#e8e6e0; --p-bg:#eeece7; --p-s1:#f8f7f3; --p-s2:#f4f2ed;
   --p-s3:#e7e5df; --p-s4:#d2d0c9; --p-on:#25241f; --p-mut:#625f58; --p-dim:#706d65;
-  --p-primary:#0065d5; --p-on-primary:#fff; --p-pc:#e0edff; --p-on-pc:#0052af;
-  --p-sec:#e3edfb; --p-on-sec:#0054ad; --p-like:#bd2851; --p-star:#886200;
+  --p-primary:#6d28d9; --p-on-primary:#fff; --p-pc:#ede9fe; --p-on-pc:#5b21b6;
+  --p-sec:#f1ecff; --p-on-sec:#4c1d95; --p-like:#bd2851; --p-star:#886200;
   --p-success:#247542; --p-danger:#c52b35; --p-on-danger:#fff;
-  --p-glow:rgb(0 122 255 / .13); --p-hover:rgb(60 60 67 / .05); --p-tint:rgb(0 122 255 / .09);
+  --p-glow:rgb(124 58 237 / .13); --p-hover:rgb(60 60 67 / .05); --p-tint:rgb(124 58 237 / .09);
   --p-shadow:0 12px 36px rgb(30 28 22 / .08);
   --ios-edge:rgb(60 56 48 / .14); --ios-highlight:rgb(255 255 255 / .92);
   --ios-glass:rgb(248 247 243 / .78); --ios-glass-solid:#f8f7f3;

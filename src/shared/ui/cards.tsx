@@ -134,7 +134,7 @@ export function WaterfallCard({ v, onOpen, priority = false }: { v: VideoCard; o
   return <MediaCard title={v.title} cover={v.cover} onOpen={onOpen} priority={priority} score={v.score}
     cornerBadges={videoCornerBadges(v)}
     episode={v.is_finished ? completedEpisodeLabel(v) : tr("更新至 {0} 集", v.episode_count)}
-    subtitle={v.tags?.slice(0, 2).join(" · ") || v.author?.name || "HGhubX"}
+    subtitle={v.tags?.slice(0, 2).join(" · ") || v.author?.name || "DramaShell"}
     progress={fmt(v.hot)}
     progressLabel={tr("{0} 次播放", fmt(v.hot))} />;
 }

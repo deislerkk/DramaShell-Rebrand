@@ -102,7 +102,7 @@ export default function DetailPage({ content, sourceKey, progress, favorite, onF
     {blocked ? <div className="tv-detail-message" role="status"><h1>内容已屏蔽</h1><p>{blocked}</p><p>你可以在设置中调整标签偏好。</p></div> : <>
       <div className="tv-detail-hero">
         <div className={`tv-detail-cover ${content.kind === "post" ? "tv-detail-cover-wide" : ""}`}>
-          {displayed && item.cover ? <img src={cover(item.cover)} alt={`${item.title}封面`} /> : <span>HGhubX</span>}
+          {displayed && item.cover ? <img src={cover(item.cover)} alt={`${item.title}封面`} /> : <span>DramaShell</span>}
         </div>
         <div className="tv-detail-copy">
           <h1>{item.title}</h1>

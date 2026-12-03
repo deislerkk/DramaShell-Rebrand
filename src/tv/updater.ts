@@ -29,7 +29,7 @@ export type TvInstallerBridge = {
 
 declare global {
   interface Window {
-    HGhubXTvInstaller?: TvInstallerBridge;
+    DramaShellTvInstaller?: TvInstallerBridge;
   }
 }
 
@@ -93,7 +93,7 @@ export async function checkTvUpdate(manual = true): Promise<void> {
     if (snap().status === "downloading") return;
     const keepDownloaded =
       Boolean(info.has_update && info.asset?.url && snap().downloadedUrl === info.asset.url) &&
-      window.HGhubXTvInstaller?.hasCachedUpdate?.() !== false;
+      window.DramaShellTvInstaller?.hasCachedUpdate?.() !== false;
     emit({
       info,
       status: keepDownloaded ? "downloaded" : info.has_update ? "available" : "up-to-date",
@@ -116,7 +116,7 @@ export function bootCheckTvUpdate(): void {
 }
 
 export function installCachedTvUpdate(): string {
-  const bridge = window.HGhubXTvInstaller;
+  const bridge = window.DramaShellTvInstaller;
   if (!bridge) {
     emit({
       installerMessage: "更新包已下载并通过 SHA-256 校验（当前非 Android TV 原生宿主，请在电视设备上完成安装）。",
