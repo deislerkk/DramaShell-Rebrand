@@ -1,3 +1,10 @@
+# DramaShell（HGhubX 换壳版 · 非商业）
+
+> **本仓库是 [deislerkk/HGhubX](https://github.com/deislerkk/HGhubX) 的换壳 fork**，仅作学习、内部验证与非商业分发。
+> 许可证保持 **PolyForm Noncommercial 1.0.0**：禁止任何商业用途（广告/会员/付费点播/作为收费服务分发）。
+> 改动清单与保留项见 [REBRAND-NOTES.md](REBRAND-NOTES.md)，进度计划见 [ROADMAP.md](ROADMAP.md)。
+> 商业化路线由并行推进的自研壳承载（见 ROADMAP 中的说明）。
+
 > ### ⚠️ 中国大陆下载与传播限制
 >
 > **禁止在中国大陆地区下载、复制、分享、传播本软件及通过本软件获取的相关资源；不得提供相关下载链接或传播服务。**
@@ -6,9 +13,9 @@
 
 <div align="center">
 
-<img src="hghubx.svg" alt="HGhubX" width="128" height="128" />
+<img src="dramashell.svg" alt="DramaShell" width="128" height="128" />
 
-# HGhubX
+# DramaShell
 
 **第三方客户端 · Rust + Tauri 2**
 
