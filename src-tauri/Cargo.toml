@@ -1,6 +1,6 @@
 [package]
 name = "dramashell"
-version = "3.0.0-rs.1"
+version = "0.1.0"
 description = "HGhubX client"
 authors = ["HGhubX"]
 license = "PolyForm-Noncommercial-1.0.0"

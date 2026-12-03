@@ -51,7 +51,7 @@ if (target === "all" || target === "standard") {
     "package.json": pkg.version,
     "src-tauri/tauri.conf.json": tauri.version,
     "src-tauri/Cargo.toml": cargoVersion,
-    "src-tauri/Cargo.lock (hghubx)": lockVersion,
+    "src-tauri/Cargo.lock (dramashell)": lockVersion,
   };
   for (const [file, version] of Object.entries(versions)) console.log(`${file}: ${version || "<missing>"}`);
 

@@ -1,16 +1,17 @@
 # DramaShell 换壳说明（REBRAND-NOTES）
 
 本文档记录基于 HGhubX（deislerkk/HGhubX，PolyForm Noncommercial 1.0.0）的换壳改造内容。
-**占位品牌名 "DramaShell" 与版本号 "3.0.0-rs.1" 均为占位，正式发布前请全局替换为真实品牌。**
+**占位品牌名 "DramaShell" 为占位，正式发布前请全局替换为真实品牌。**
+**版本号按标准语义化版本（semver）从 0.1.0 起算，与上游 HGhubX 的版本线无关。**
 
 ## 已完成的改动（本次换壳）
 
 | 类别 | 文件 | 改动 |
 | --- | --- | --- |
 | 应用名 | package.json / Cargo.toml / tauri.conf.json / tauri.tv.conf.json / index.html / src/ 全部界面文案 | HGhubX → DramaShell |
-| 版本号 | package.json / Cargo.toml / Cargo.lock / tauri.conf.json / tauri.tv.conf.json | 2.2.10 → 3.0.0-rs.1（TV 2.2.5 同步） |
+| 版本号 | package.json / Cargo.toml / Cargo.lock / tauri.conf.json / tauri.tv.conf.json | 0.1.0 起算（标准 semver） |
 | 包标识 | tauri.conf.json / tauri.tv.conf.json | identifier → com.dramashell.app / com.dramashell.tv |
-| 版本码 | tauri.conf.json / tauri.tv.conf.json | android versionCode → 3000000（同步校验通过） |
+| 版本码 | tauri.conf.json / tauri.tv.conf.json | android versionCode → 1000（同步校验通过） |
 | 库名 | Cargo.toml [lib] / src-tauri/src/main.rs | hghubx_lib → dramashell_lib |
 | UI 配色 | src/styles/ios.css | 主色蓝色 #74b7ff → 紫色 #a78bfa（暗色主题）、#0065d5 → #6d28d9（亮色主题），glow/tint 同步 |
 | 窗口 | tauri.conf.json | 标题 DramaShell，背景色 #101012 |
