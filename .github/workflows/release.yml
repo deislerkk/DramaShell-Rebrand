@@ -3,9 +3,12 @@ run-name: "Release · ${{ inputs.tag != '' && inputs.tag || github.ref_name }}${
 
 # 标准版打包与发布（CD）：推送 v* tag 或手动触发时先跑轻量前置门禁，再按平台编译并发布标准版 GitHub Release。
 # 日常 CI 校验见 .github/workflows/ci.yml；TV 版独立发版见 .github/workflows/tv-release.yml。
+# 注（换壳 fork）：原上游在 push v* 标签时自动触发六平台 CD 打包+签名+发布，
+# 本仓库尚未配置签名密钥（ANDROID_KEY_* 等 secrets），标签推送会直接失败。
+# 改为仅手动触发（workflow_dispatch）；配置好签名密钥并验证打包后，可恢复：
+#   push:
+#     tags: ["v*"]
 on:
-  push:
-    tags: ["v*"]
   workflow_dispatch:
     inputs:
       platforms:
